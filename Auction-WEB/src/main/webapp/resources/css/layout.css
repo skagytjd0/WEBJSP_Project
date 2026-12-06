@@ -1,0 +1,128 @@
+@charset "UTF-8";
+
+/* 사용성 원칙: 일관성과 표준 / 미적이고 미니멀한 디자인 */
+* {
+	box-sizing: border-box;
+}
+
+body {
+	margin: 0;
+	padding: 0;
+	font-family: 'Malgun Gothic', verdana, sans-serif;
+	font-size: 14px;
+	line-height: 1.6;
+	color: #333;
+	background-color: #F4F6F9;
+}
+
+header {
+	max-width: 1100px;
+	margin: 16px auto 12px auto;
+	background-color: #FFFFFF;
+	border: 1px solid #D4E0EE;
+	border-radius: 8px;
+	padding: 10px 16px;
+}
+
+section {
+	max-width: 1100px;
+	margin: 0 auto 20px auto;
+	min-height: 540px;
+	background-color: #FFFFFF;
+	border: 1px solid #D4E0EE;
+	border-radius: 8px;
+	padding: 24px 28px;
+}
+
+footer {
+	max-width: 1100px;
+	margin: 0 auto 24px auto;
+	padding: 16px 20px;
+	background-color: #E6EDF5;
+	border: 1px solid #D4E0EE;
+	border-radius: 8px;
+	text-align: center;
+	color: #4F76A3;
+	font-size: 13px;
+}
+
+/* 헤더 내비게이션 */
+header table, header th, header td {
+	border: none;
+	background-color: transparent !important;
+}
+
+header nav {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 6px;
+	padding-top: 4px;
+}
+
+header nav a {
+	display: inline-block;
+	padding: 5px 12px;
+	border-radius: 5px;
+	color: #2C4A70;
+	font-weight: bold;
+	text-decoration: none;
+}
+
+header nav a:hover {
+	background-color: #E6EDF5;
+	text-decoration: none;
+}
+
+.user-status {
+	font-size: 13px;
+	color: #4F76A3;
+	margin-left: 10px;
+}
+
+/* 제목 및 구분선 */
+h2 {
+	color: #2C4A70;
+	margin: 8px 0;
+	font-size: 20px;
+}
+
+h3 {
+	color: #2C4A70;
+	margin: 18px 0 10px 0;
+	font-size: 16px;
+}
+
+hr {
+	border: none;
+	border-top: 2px solid #E6EDF5;
+	margin: 10px 0;
+}
+
+/* 안내 박스 및 도움말 (사용성 원칙: 도움말 및 문서화 / 기억보다 인식) */
+.info-box {
+	background-color: #F7F9FC;
+	border: 1px solid #D4E0EE;
+	border-left: 4px solid #4F76A3;
+	border-radius: 6px;
+	padding: 14px 18px;
+	margin: 16px auto;
+	max-width: 820px;
+	text-align: left;
+	font-size: 13.5px;
+	color: #444;
+}
+
+.help-text {
+	font-size: 12.5px;
+	color: #666;
+	margin-top: 4px;
+}
+
+.quick-actions {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: center;
+	gap: 10px;
+	margin: 18px 0;
+}

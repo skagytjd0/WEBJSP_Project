@@ -1,0 +1,174 @@
+@charset "UTF-8";
+
+/* 사용성 원칙: 일관성과 표준 / 시스템 상태의 가시성 / 오류 방지 */
+table, th, td {
+	border: 1px solid #D4E0EE;
+	border-collapse: collapse;
+	font-family: 'Malgun Gothic', verdana, sans-serif;
+	color: #333;
+}
+
+table {
+	width: 100%;
+	margin: 8px 0;
+}
+
+th, td {
+	padding: 9px 12px;
+	font-size: 13.5px;
+}
+
+table th {
+	background-color: #E6EDF5;
+	color: #2C4A70;
+	font-weight: bold;
+	text-align: center;
+}
+
+tr:nth-child(odd) {
+	background-color: #F7F9FC;
+}
+
+section table tr:hover td {
+	background-color: #EDF3FA;
+}
+
+a:link, a:visited {
+	color: #3B6998;
+	text-decoration: none;
+}
+
+a:hover {
+	color: #1F456E;
+	text-decoration: underline;
+}
+
+/* 폼 입력 요소 (기억보다 인식, 포커스 가시성) */
+input[type="text"],
+input[type="password"],
+input[type="email"],
+input[type="number"],
+select,
+textarea {
+	padding: 7px 10px;
+	border: 1px solid #B8C9DC;
+	border-radius: 4px;
+	font-family: inherit;
+	font-size: 13.5px;
+	color: #333;
+	background-color: #FFFFFF;
+}
+
+input:focus, select:focus, textarea:focus {
+	outline: none;
+	border-color: #4F76A3;
+	box-shadow: 0 0 0 2px rgba(79, 118, 163, 0.2);
+}
+
+/* 버튼 스타일 (사용자 제어와 자유 / 위험 동작 시각적 구분으로 오류 방지) */
+button, .btn {
+	display: inline-block;
+	padding: 7px 14px;
+	border: 1px solid #4F76A3;
+	border-radius: 5px;
+	background-color: #4F76A3;
+	color: #FFFFFF !important;
+	font-family: inherit;
+	font-size: 13.5px;
+	font-weight: bold;
+	cursor: pointer;
+	text-decoration: none !important;
+	vertical-align: middle;
+}
+
+button:hover, .btn:hover {
+	background-color: #3B5D85;
+	border-color: #3B5D85;
+}
+
+button[type="button"], .btn-secondary {
+	background-color: #FFFFFF;
+	color: #2C4A70 !important;
+	border: 1px solid #B8C9DC;
+}
+
+button[type="button"]:hover, .btn-secondary:hover {
+	background-color: #E6EDF5;
+}
+
+.btn-danger {
+	background-color: #C94A4A !important;
+	border-color: #C94A4A !important;
+	color: #FFFFFF !important;
+}
+
+.btn-danger:hover {
+	background-color: #A83838 !important;
+	border-color: #A83838 !important;
+}
+
+/* 상태 배지 (시스템 상태의 가시성) */
+.badge {
+	display: inline-block;
+	padding: 2px 8px;
+	border-radius: 12px;
+	font-size: 12px;
+	font-weight: bold;
+}
+
+.badge-active {
+	background-color: #E3F3E8;
+	color: #1F6E3D;
+}
+
+.badge-wait {
+	background-color: #FFF4DC;
+	color: #9A6700;
+}
+
+.badge-closed {
+	background-color: #ECEFF3;
+	color: #555;
+}
+
+.badge-danger {
+	background-color: #FCE8E8;
+	color: #B42318;
+}
+
+.badge-admin {
+	background-color: #E6EDF5;
+	color: #2C4A70;
+}
+
+/* 페이징 영역 (시스템 상태의 가시성 / 효율적 이동) */
+.paging {
+	margin-top: 16px;
+	text-align: center;
+}
+
+.paging a, .paging strong {
+	display: inline-block;
+	min-width: 30px;
+	padding: 4px 9px;
+	margin: 0 2px;
+	border-radius: 4px;
+	border: 1px solid #D4E0EE;
+	font-size: 13px;
+	text-decoration: none;
+}
+
+.paging a {
+	background-color: #FFFFFF;
+	color: #3B6998;
+}
+
+.paging a:hover {
+	background-color: #E6EDF5;
+}
+
+.paging strong {
+	background-color: #4F76A3;
+	border-color: #4F76A3;
+	color: #FFFFFF;
+}
